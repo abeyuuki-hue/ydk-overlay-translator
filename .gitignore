@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+translation_cache.json
+*.tmp
+ydk_overlay_capture_*.png
+dist/
+build/
